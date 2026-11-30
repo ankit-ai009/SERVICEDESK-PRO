@@ -1,4 +1,7 @@
-const API = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API = (
+  import.meta.env.VITE_API_URL ||
+  "https://servicedesk-pro-9z1j.onrender.com"
+).replace(/\/+$/, "");
 
 export async function api(path, method = "GET", body, form) {
   const headers = {};
