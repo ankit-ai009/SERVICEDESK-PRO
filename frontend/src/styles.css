@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --sd-bg:#f3f6f5; --sd-panel:#ffffff; --sd-ink:#15211f; --sd-mute:#5b6b68; --sd-line:#d9e2e0; }
+.dark { --sd-bg:#0e1514; --sd-panel:#16211f; --sd-ink:#e7f0ee; --sd-mute:#9aaca8; --sd-line:#294340; color-scheme: dark; }
+
+@layer base {
+  body { @apply bg-bg text-ink; font-family: var(--font), system-ui, sans-serif; }
+  input, select, textarea { @apply w-full rounded-md border border-line bg-panel px-2.5 py-2 text-sm text-ink; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-accent2; }
+}
